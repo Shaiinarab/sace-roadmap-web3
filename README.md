@@ -138,7 +138,7 @@
 
 
 
-**قابلیت‌های همکاری احتمالی (نه مسیر مستقل SACE):** [مدیریت](https://github.com/Shaiinarab/zand-sace/blob/main/06-research/interdisciplinary-management.md) · [حقوق](https://github.com/Shaiinarab/zand-sace/blob/main/06-research/interdisciplinary-law.md) · [حسابداری](https://github.com/Shaiinarab/zand-sace/blob/main/06-research/interdisciplinary-accounting.md).
+**قابلیت‌های همکاری احتمالی (نه مسیر مستقل SACE):** [یادداشت قابلیت‌های همکاران](https://github.com/Shaiinarab/zand-sace/blob/main/06-research/archive/partner-capability-notes.md).
 
 ## همکاری میان‌رشته‌ای: مدیریت، حقوق و حسابداری
 
