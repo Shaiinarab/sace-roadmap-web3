@@ -6,9 +6,9 @@
 
 **وب‌سایت:** https://shaiinarab.github.io/web3-roadmap/
 
-## جایگاه در جامعه مالی زند
+## جایگاه در اکوسیستم مالی SACE
 
-این مسیر یکی از سه شاخه‌ی **Zand Financial Systems Lab** است:
+این مسیر یکی از سه شاخه‌ی **SACE Financial Systems & Product Lab** است:
 
 - [FinTech Roadmap](https://github.com/Shaiinarab/Fintech-roadmap) — کشف مسئله، محصول مالی و ساخت استارتاپ
 - [Quantitative Finance Roadmap](https://github.com/Shaiinarab/Quant-roadmap) — داده مالی، مدل‌سازی، اندازه‌گیری ریسک و پژوهش
@@ -124,14 +124,51 @@
 
 ## اتصال به اکوسیستم Zand CE
 
-این مسیر مستقل است، اما از هسته مشترک مهارت‌ها و معیارهای تحویل در [Zand CE Hub](https://shaiinarab.github.io/zand-ce-association/) و [معماری یادگیری میان‌رشته‌ای](https://github.com/Shaiinarab/zand-ce-association/blob/main/06-research/learning-architecture.md) پیروی می‌کند.
+این مسیر مستقل است، اما از هسته مشترک مهارت‌ها و معیارهای تحویل در [SACE](https://shaiinarab.github.io/zand-ce-association/) و [معماری یادگیری میان‌رشته‌ای](https://github.com/Shaiinarab/zand-ce-association/blob/main/06-research/learning-architecture.md) پیروی می‌کند.
 
 - [Workshop Zero — AI & Agent Engineering](https://shaiinarab.github.io/workshop-zero/)
 - [Bootcraft — Systems & Linux](https://shaiinarab.github.io/bootcraft-workshops/)
-- [Zand Researcher — Research Skills](https://shaiinarab.github.io/zand-researcher/)
+- [Researcher — Research Skills](https://shaiinarab.github.io/zand-researcher/)
 - [CE English — Technical English](https://shaiinarab.github.io/ce-english/)
 - [Web3 & DeFi Roadmap](https://shaiinarab.github.io/web3-roadmap/)
 - [Quantitative Finance Roadmap](https://shaiinarab.github.io/Quant-roadmap/)
 - [FinTech Roadmap](https://shaiinarab.github.io/Fintech-roadmap/)
 
 تیم‌های پروژه بر اساس مسئله شکل می‌گیرند؛ دانشجوها می‌توانند از چند مسیر عضو بگیرند و با Project Brief، interfaceهای روشن و بازبینی همتا همکاری کنند.
+
+
+## همکاری میان‌رشته‌ای: مدیریت، حقوق و حسابداری
+
+وب۳ یک گزینه معماری و مجموعه‌ای از سازوکارهای اقتصادی است، نه پاسخ پیش‌فرض به هر مسئله. ارزیابی پروتکل به دانش مدیریت، حقوق و حسابداری نیاز دارد. همکاری انجمن‌ها **پیشنهادی** است و تا توافق رسمی نباید شریک قطعی معرفی شوند.
+
+### مسیرهای تخصصی مکمل
+
+**مدیریت — محصول و حاکمیت**
+- مسئله کاربر، مدل ارزش، عملیات و مدیریت محصول پروتکل
+- ساختار تصمیم‌گیری، governance، مدیریت خزانه و ریسک عملیاتی
+- انگیزه مشارکت، تعارض منافع و تمرکز تصمیم
+- انتخاب میان معماری متمرکز، غیرمتمرکز یا ترکیبی
+
+**حقوق — دارایی دیجیتال و قرارداد**
+- قرارداد هوشمند، شرایط خدمت، مسئولیت و مالکیت فکری
+- حریم خصوصی، حفاظت مصرف‌کننده و مدیریت اختلاف
+- تحلیل ریسک مقرراتی با توجه به حوزه قضایی
+- AML/KYC فقط به‌عنوان مفاهیم کنترلی و شناخت ریسک؛ این مخزن راهنمای دور زدن کنترل‌ها نیست
+- مقررات ایران و سایر کشورها ممکن است متفاوت و متغیر باشند؛ پیش از هر استفاده عملی، منبع رسمی و متخصص حقوقی لازم است
+
+**حسابداری — دفترکل و گزارش‌گری**
+- ردیابی رویدادهای عمومی زنجیره و تطبیق آن با دفترکل
+- ثبت کارمزد شبکه، درآمد، دارایی، بدهی و تعهدات در سناریوهای آموزشی
+- تعریف سیاست حسابداری و طبقه‌بندی دارایی با توجه به چارچوب قابل اعمال
+- audit trail، کنترل داخلی، custody risk و محدودیت داده آن‌چین
+- مالیات و گزارش‌گری فقط با بررسی استاندارد و مقررات مرتبط؛ طبقه‌بندی دارایی را حدس نزنید
+
+### پروژه مشترک پیشنهادی
+بازبینی یک پروتکل آزمایشی با داده عمومی و کیف پول ساختگی:
+- کامپیوتر: قرارداد/داده و شواهد فنی
+- Quant: تحلیل کارمزد، نقدینگی و ریسک با فرض‌های مستند
+- مدیریت: هدف محصول، governance و عملیات
+- حقوق: نقشه تعهدات و ریسک‌های حقوقی
+- حسابداری: ردیابی رویداد و سناریوی گزارش مالی
+
+هیچ تراکنش واقعی، کلید خصوصی، سرمایه یا مدیریت دارایی در تمرین لازم نیست. خروجی، گزارش آموزشی است؛ نه ممیزی رسمی، مشاوره حقوقی یا پیشنهاد سرمایه‌گذاری.
