@@ -124,7 +124,7 @@
 
 ## اتصال به اکوسیستم SACE
 
-این مسیر مستقل است، اما از هسته مشترک مهارت‌ها و معیارهای تحویل در [SACE](https://shaiinarab.github.io/zand-ce-association/) و [معماری یادگیری میان‌رشته‌ای](https://github.com/Shaiinarab/zand-ce-association/blob/main/06-research/learning-architecture.md) پیروی می‌کند.
+این مسیر مستقل است، اما از هسته مشترک مهارت‌ها و معیارهای تحویل در [SACE](https://shaiinarab.github.io/zand-sace/) و [معماری یادگیری میان‌رشته‌ای](https://github.com/Shaiinarab/zand-sace/blob/main/06-research/learning-architecture.md) پیروی می‌کند.
 
 - [Workshop Zero — AI & Agent Engineering](https://shaiinarab.github.io/workshop-zero/)
 - [Bootcraft — Systems & Linux](https://shaiinarab.github.io/bootcraft-workshops/)
@@ -138,7 +138,7 @@
 
 
 
-**مسیرهای تخصصی مکمل SACE:** [مدیریت](https://github.com/Shaiinarab/zand-ce-association/blob/main/06-research/interdisciplinary-management.md) · [حقوق](https://github.com/Shaiinarab/zand-ce-association/blob/main/06-research/interdisciplinary-law.md) · [حسابداری](https://github.com/Shaiinarab/zand-ce-association/blob/main/06-research/interdisciplinary-accounting.md).
+**قابلیت‌های همکاری احتمالی (نه مسیر مستقل SACE):** [مدیریت](https://github.com/Shaiinarab/zand-sace/blob/main/06-research/interdisciplinary-management.md) · [حقوق](https://github.com/Shaiinarab/zand-sace/blob/main/06-research/interdisciplinary-law.md) · [حسابداری](https://github.com/Shaiinarab/zand-sace/blob/main/06-research/interdisciplinary-accounting.md).
 
 ## همکاری میان‌رشته‌ای: مدیریت، حقوق و حسابداری
 
