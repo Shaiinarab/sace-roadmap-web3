@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a1018">
+<meta name="description" content="نقشه‌راه فارسی توسعه، تحلیل و ارزیابی پروتکل‌های وب۳ و DeFi؛ از مبانی شبکه تا اقتصاد پروتکل، داده آن‌چین و امنیت.">
+<meta property="og:title" content="Web3 &amp; DeFi Roadmap | AFTER THE HYPE">
+<meta property="og:description" content="از هیجان قیمت تا فهم زیرساخت، توسعه، ریسک و داده پروتکل.">
+<meta property="og:url" content="https://shaiinarab.github.io/sace-roadmap-web3/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fa_IR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://shaiinarab.github.io/sace-roadmap-web3/">
+<title>Web3 &amp; DeFi Roadmap | AFTER THE HYPE — برنامهٔ اجرا</title>
+<style>
+:root{color-scheme:dark;--bg:#0a1018;--panel:#111c28;--panel2:#162434;--line:#26394a;--text:#ecf2f4;--muted:#9aabb7;--mint:#b8f36b;--cyan:#6bd6db;--orange:#ff966b;--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:radial-gradient(ellipse at 82% 8%,#14303a 0,transparent 32rem),radial-gradient(ellipse at 10% 38%,#18233a 0,transparent 30rem),var(--bg);color:var(--text);font-family:Vazirmatn,"Noto Sans Arabic",Tahoma,system-ui,sans-serif;line-height:1.85}a{color:inherit;text-decoration:none}button,input{font:inherit}button,a,input{accent-color:var(--mint)}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--mint);outline-offset:4px}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.topline{border-bottom:1px solid #243441;color:var(--muted);font-size:11px;letter-spacing:.12em;padding:9px 20px;display:flex;justify-content:space-between;gap:12px}.topline span:last-child{color:var(--mint)}.header{position:sticky;top:0;z-index:10;background:#0a1018eF;backdrop-filter:blur(16px);border-bottom:1px solid #263644}.nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.08em;direction:ltr}.brand-mark{width:38px;height:38px;border:1px solid var(--mint);color:var(--mint);border-radius:12px;display:grid;place-items:center;font-size:24px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:0;font-weight:500;text-align:right}.navlinks{display:flex;gap:22px;color:#b5c3cd;font-size:13px}.navlinks a:hover{color:var(--mint)}.pill{border:1px solid #4d6b4d;border-radius:999px;padding:7px 13px;color:var(--mint);font-size:12px}.hero{padding:90px 0 58px}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:55px;align-items:center}.eyebrow{color:var(--mint);font-size:11px;letter-spacing:.17em;direction:ltr;text-align:right}.hero h1{font-size:clamp(42px,6vw,76px);line-height:1.2;letter-spacing:-.045em;margin:16px 0 20px}.hero h1 em{font-style:normal;color:var(--mint)}.lead{color:#b7c5cd;font-size:17px;max-width:680px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;padding:12px 18px;font-weight:800;font-size:13px;border:1px solid var(--line)}.btn-primary{background:var(--mint);color:#101810;border-color:var(--mint)}.btn-quiet{color:#dce7e9;background:#101a25}.hero-note{margin-top:23px;color:var(--muted);font-size:12px}.hero-art{min-height:390px;border:1px solid #314b5b;border-radius:28px;padding:24px;position:relative;overflow:hidden;background:linear-gradient(145deg,#142733,#0d1721 65%);box-shadow:0 30px 80px #0005}.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #3c7270;border-radius:50%;width:290px;height:290px;right:-85px;top:35px;box-shadow:0 0 0 28px #6bd6db08,0 0 0 56px #6bd6db05}.hero-art:after{width:190px;height:190px;right:-35px;top:85px;border-color:#b8f36b66}.stamp{position:absolute;top:28px;left:28px;color:var(--mint);font-size:12px;line-height:1.3;direction:ltr;text-align:left;letter-spacing:.15em}.chain{position:relative;z-index:1;border:1px solid #375363;background:#14212de8;border-radius:14px;padding:15px 17px;margin:35px 0 0;width:75%;box-shadow:0 15px 30px #0004}.chain:nth-of-type(3){margin-right:15%}.chain:nth-of-type(4){margin-right:3%}.chain small{display:block;color:var(--muted);font-size:10px;direction:ltr;letter-spacing:.1em}.chain b{display:block;color:var(--cyan);font-size:20px;direction:ltr}.chain span{color:#9ab0bd;font-size:10px;direction:ltr}.art-footer{position:absolute;bottom:22px;right:24px;left:24px;display:flex;justify-content:space-between;color:#79919d;font-size:10px;direction:ltr}.thesis-strip{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line);padding:19px 0;margin-top:32px;gap:16px}.thesis-strip div{display:flex;gap:12px;align-items:center}.thesis-strip b{font:700 24px system-ui;color:var(--mint)}.thesis-strip span{font-size:13px;color:#b4c2ca}.section{padding:82px 0}.section.alt{background:#0e1822;border-block:1px solid #1e303e}.section-head{display:flex;justify-content:space-between;align-items:end;gap:26px;margin-bottom:30px}.section-kicker{color:var(--mint);font:11px system-ui;letter-spacing:.16em;direction:ltr;text-align:right}.section h2{font-size:clamp(28px,4vw,44px);line-height:1.35;margin:8px 0}.section-head p{max-width:420px;color:var(--muted);font-size:14px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:linear-gradient(145deg,#142330,#111b26);border:1px solid var(--line);border-radius:var(--radius);padding:23px}.card .number{font:11px system-ui;color:var(--cyan);letter-spacing:.12em;direction:ltr}.card h3{margin:10px 0 5px;font-size:20px}.card p{color:var(--muted);font-size:13px;margin:0}.lab-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.lab{border:1px solid var(--line);background:var(--panel);border-radius:var(--radius);padding:24px}.lab h3{margin:8px 0;font-size:20px}.lab p{font-size:13px;color:var(--muted)}.field{display:flex;gap:8px;align-items:center;margin:16px 0}.field input[type=text],.field input[type=number]{min-width:0;flex:1;background:#09131d;border:1px solid #334959;color:var(--text);border-radius:10px;padding:12px;direction:ltr}.field button{background:var(--mint);border:0;border-radius:10px;color:#10200f;padding:12px 15px;font-weight:900;cursor:pointer}.output{margin-top:14px;padding:14px;border-radius:12px;background:#0b151f;color:#bed0d5;font-size:13px;min-height:52px}.output strong{color:var(--mint)}.fit-list{display:grid;gap:10px;margin:18px 0}.fit-list label{display:flex;align-items:flex-start;gap:12px;border:1px solid #2a3d4c;padding:12px;border-radius:12px;color:#d8e2e5;font-size:13px}.fit-list input{margin-top:7px;width:17px;height:17px;flex:none}.range-row{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;margin-top:18px}.range-row input{grid-column:1/-1;width:100%}.metric-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}.metric-tabs button{background:#14212e;color:#cad8df;border:1px solid #334958;border-radius:999px;padding:8px 14px;cursor:pointer}.metric-tabs button[aria-pressed=true]{background:var(--mint);color:#10200f;border-color:var(--mint);font-weight:900}.metric-detail{background:#111e2a;border:1px solid var(--line);border-radius:18px;padding:22px;min-height:150px}.metric-detail h3{margin:0 0 6px}.metric-detail p{color:var(--muted);margin:0;font-size:14px}.warn{border-right:3px solid var(--orange);padding:12px 15px;background:#ff966b12;color:#d7c6bd;font-size:12px;margin-top:17px}.program{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.program .card{position:relative}.duration{display:inline-block;color:var(--mint);font-size:12px;margin-bottom:8px}.links{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.tool{padding:14px;border:1px solid var(--line);border-radius:14px;background:#101b26}.tool b{display:block;color:var(--cyan);font-size:14px}.tool span{color:var(--muted);font-size:11px}.tool:hover{border-color:#6bd6db88}.final-note{border:1px solid #67523f;background:#ff966b0c;border-radius:20px;padding:22px;display:flex;gap:16px;align-items:flex-start}.final-note .mark{width:38px;height:38px;flex:none;border-radius:12px;background:#ff966b1e;color:var(--orange);display:grid;place-items:center;font-weight:900;font-size:20px}.final-note p{margin:0;color:#c2cdd0;font-size:13px}.footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:11px}.footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.muted{color:var(--muted)}.ltr{direction:ltr;unicode-bidi:isolate} @media(max-width:820px){.hero-grid{grid-template-columns:1fr;gap:28px}.hero-art{min-height:320px}.navlinks{display:none}.grid3,.program{grid-template-columns:1fr}.links{grid-template-columns:repeat(2,1fr)}.section-head{display:block}.section-head p{max-width:none}.thesis-strip{grid-template-columns:1fr}.lab-grid{grid-template-columns:1fr}}@media(max-width:480px){.wrap{width:min(100% - 28px,1120px)}.topline span:nth-child(2){display:none}.hero{padding-top:55px}.hero h1{font-size:43px}.hero-art{min-height:300px}.chain{width:90%}.chain:nth-of-type(3){margin-right:6%}.field{flex-wrap:wrap}.field button{width:100%}.links{grid-template-columns:1fr}.section{padding:60px 0}}
+
+.ecosystem-links{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:14px}.ecosystem-links a{color:var(--mint);font-size:12px;text-decoration:underline;text-underline-offset:4px}.ecosystem-links a:focus-visible{outline:2px solid var(--mint);outline-offset:4px;border-radius:4px}@media(max-width:720px){.ecosystem-links{gap:10px 16px}}.skip{position:absolute;top:-3rem;right:1rem;background:var(--mint);color:#0a1018;padding:.5rem 1rem;border-radius:8px;font-weight:700;z-index:99}.skip:focus{top:1rem}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}@media print{.header,.actions,.metric-tabs,.lab button{display:none}body{background:#fff;color:#000}a{text-decoration:underline}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Course","name":"نقشه‌راه وب۳ و امور مالی غیرمتمرکز","alternateName":"AFTER THE HYPE · WEB3 ROADMAP","description":"نقشه‌راه آموزشی درباره توسعه، تحلیل و ارزیابی پروتکل‌های وب۳، DeFi، داده آن‌چین و امنیت قرارداد هوشمند.","inLanguage":"fa","url":"https://shaiinarab.github.io/sace-roadmap-web3/","isAccessibleForFree":true,"provider":{"@type":"EducationalOrganization","name":"SACE","url":"https://shaiinarab.github.io/sace-hub/"},"teaches":["blockchain fundamentals","smart contract development","DeFi mechanisms and protocol risk","on-chain data analysis","smart contract security"]}
+</script>
+<link rel="stylesheet" href="./assets/sace-pathway.css"></head>
+<body>
+<a class="skip" href="#top">رفتن به محتوای اصلی</a>
+<div class="topline"><span>FIELD NOTES / 01</span><span>BLOCKCHAIN · DEFI · ON-CHAIN INTELLIGENCE</span><span>کارگاه آموزشی، نه سیگنال معاملاتی</span></div>
+<header class="header"><div class="wrap nav">
+<a class="brand" href="#top"><span class="brand-mark">◇</span><span>AFTER THE HYPE<small>نقشه‌راه وب۳ و امور مالی غیرمتمرکز</small></span></a>
+<nav class="navlinks"><a href="#thesis">چرا بلاکچین؟</a><a href="index.html#labs">آزمایشگاه</a><a href="index.html#metrics">داده بازار</a><a href="#program">برنامه</a></nav>
+<a class="pill" href="#program">مسیر یادگیری ↙</a>
+</div></header>
+<nav class="sace-bar" aria-label="ناوبری مسیر"><a href="#start-here"><span class="n">01</span>شروع</a><a href="index.html"><span class="n">02</span>نقشه</a><a href="index.html#sace-diag"><span class="n">03</span>آزمون تشخیصی</a><a href="index.html#next-steps"><span class="n">04</span>ادامه</a><a href="index.html#sources"><span class="n">05</span>منابع</a></nav>
+<main id="top">
+<section class="hero"><div class="wrap hero-grid">
+<div><div class="eyebrow">WEB3 &amp; DEFI / AFTER THE HYPE</div><h1>وقتی هیاهو<br><em>می‌خوابد،</em><br>زیرساخت می‌ماند.</h1>
+<p class="lead">قرار نیست اینجا سیگنال خرید و فروش بگیریم. قرار است بفهمیم بلاکچین چه مسئله‌ای را حل می‌کند، دیفای چطور کار می‌کند و چطور داده‌های واقعی را از روایت‌های پرزرق‌وبرق بازار جدا کنیم.</p>
+<div class="actions"><a class="btn btn-primary" href="#program">ورود به مسیر یادگیری ↙</a><a class="btn btn-quiet" href="index.html#labs">شروع تمرین عملی ↗</a></div>
+<p class="hero-note">● آموزش مفهومی + مشاهده داده عمومی + شبیه‌سازی بدون پول واقعی</p></div>
+<div class="hero-art"><div class="stamp">NO HYPE<br>WITHOUT<br>DATA</div><div class="chain"><small>BLOCK / CONSENSUS</small><b>STATE → VERIFIED</b><span>INDEPENDENT VALIDATORS</span></div><div class="chain"><small>PROTOCOL / EXECUTION</small><b>AMM · LENDING · L2</b><span>RULES THAT EXECUTE</span></div><div class="chain"><small>ON-CHAIN / EVIDENCE</small><b>TVL ≠ VALUE</b><span>READ THE DEFINITION</span></div><div class="art-footer"><span>01 / FOUNDATIONS</span><span>VERIFIABLE BY DESIGN</span></div></div>
+</div>
+<div class="wrap thesis-strip"><div><b>01</b><span>فناوری، نه توکن‌بازی</span></div><div><b>02</b><span>پروتکل، نه وعده سود</span></div><div><b>03</b><span>داده، نه حدس و هیجان</span></div></div>
+</section><section class="sace-start" id="start-here"><p class="sace-eyebrow">SACE START HERE</p><h2>قبل از شروع «وب۳ و آخرین قطرات هایپ» — این‌ها را چک کن</h2><p class="sace-sub">این کارت نقطهٔ شروع صادقانهٔ مسیر است: اگر پیش‌نیازها را داری شروع کن، اگر نداری همین‌جا مسیر جایگزین را می‌بینی. بعد از آن هم یک آزمون تشخیصی پایین صفحه هست که جایت را دقیق می‌گوید.</p><ul class="sace-reqs"><li><b>فهم پایهٔ وب و اینترنت</b><span>این‌که مرورگر، سرور و API چه می‌کنند؛ در مسیر از همین‌جا شروع می‌شود.</span></li><li><b>آمادگی برای ریاضی سبک</b><span>مرحلهٔ ۱ هش و امضا دارد؛ فرمول پیچیده نیست ولی دقیق است.</span></li><li><b>یک کیف پول آزمایشی (بعداً)</b><span>اول روی شبکهٔ تستی؛ هیچ پول واقعی در این مسیر دست نمی‌خورد.</span></li><li><b>ذهن نقاد نسبت به هایپ</b><span>نام مسیر خودش هشدار است: اول مسئله، بعد فناوری.</span></li></ul><div class="sace-meta"><span class="sace-tag">شروع: مبتدی</span><span class="sace-tag">مسیر مفاهیم تا ارزیابی پروتکل</span><span class="sace-tag">تمرکز: مسئله، EVM، DeFi، آن‌چین</span><span class="sace-tag">تحقیقی، نه تبلیغاتی</span></div></section>
+<section class="section" id="thesis"><div class="wrap">
+<div class="section-head"><div><div class="section-kicker">01 / THE THESIS</div><h2>افت هایپ، به معنی<br>پایان مسئله نیست.</h2></div><p>بلاکچین پاسخ همه‌چیز نیست. ارزش یادگیری آن در شناختن مرزهای کاربردش است: توافق بر وضعیت مشترک، تسویه قابل‌راستی‌آزمایی و اجرای برنامه‌پذیر میان بازیگران مستقل.</p></div>
+<div class="grid3">
+<article class="card"><div class="number">01 / CONSENSUS</div><h3>اجماع و اعتماد</h3><p>گره‌های مستقل چطور بدون اپراتور واحد درباره ترتیب تراکنش‌ها و وضعیت معتبر شبکه توافق می‌کنند؟</p></article>
+<article class="card"><div class="number">02 / EXECUTION</div><h3>قرارداد و پروتکل</h3><p>کد روی زنجیره چگونه دارایی و وضعیت را تغییر می‌دهد؟ شفافیت کد به معنی بی‌خطر بودن آن نیست.</p></article>
+<article class="card"><div class="number">03 / TRADE-OFFS</div><h3>هزینه و محدودیت</h3><p>کارمزد، تأخیر، مقیاس‌پذیری، حریم خصوصی و پیچیدگی عملیاتی را کنار مزیت‌ها می‌سنجیم.</p></article>
+</div></div></section>
+<section class="section alt" id="labs"><div class="wrap">
+<div class="section-head"><div><div class="section-kicker">02 / HANDS-ON LABS</div><h2>مفهوم را فقط نخوان؛<br>آزمایشش کن.</h2></div><p>دموهای ساده برای فهم مدل ذهنی. هیچ کیف پولی وصل نمی‌شود، معامله‌ای انجام نمی‌شود و API زنده‌ای پشت اعداد این شبیه‌سازها نیست.</p></div>
+<div class="lab-grid">
+<article class="lab"><div class="number">LAB 01 / BLOCKCHAIN FIT</div><h3>آیا این مسئله به بلاکچین نیاز دارد؟</h3><p>هر پاسخ مثبت یک نشانه برای بررسی معماری غیرمتمرکز است، نه حکم قطعی برای استفاده از آن.</p>
+<div class="fit-list"><label><input type="checkbox" class="fit-q">چند سازمان مستقل باید یک وضعیت مشترک را به‌روزرسانی کنند؟</label><label><input type="checkbox" class="fit-q">شرکت‌کنندگان باید بدون اعتماد کامل به هم، وضعیت را راستی‌آزمایی کنند؟</label><label><input type="checkbox" class="fit-q">شفافیت عمومی یا مقاومت در برابر سانسور، نیاز واقعی است؟</label><label><input type="checkbox" class="fit-q">تسویه و اجرای برنامه‌پذیر روی شبکه مشترک مزیت ایجاد می‌کند؟</label></div>
+<div class="output" id="fit-result" aria-live="polite">۰ از ۴ پاسخ انتخاب شده؛ اول مسئله را دقیق تعریف کن.</div></article>
+<article class="lab"><div class="number">LAB 02 / TRANSACTION INSPECTOR</div><h3>یک تراکنش را کالبدشکافی کن.</h3><p>هش تراکنش اتریوم را وارد کن تا در اکسپلورر باز شود. این ابزار فقط قالب هش را بررسی می‌کند، نه صحت یا موفقیت تراکنش را.</p>
+<div class="field"><input type="text" id="tx-hash" class="ltr" placeholder="0x + 64 hexadecimal characters" spellcheck="false" aria-label="Transaction hash"><button id="open-tx" type="button">بازکردن در Etherscan ↗</button></div>
+<div class="output" id="tx-result" aria-live="polite">برای تمرین از یک تراکنش عمومی و تأییدشده استفاده کن؛ کلید خصوصی یا عبارت بازیابی را هرگز وارد نکن.</div></article>
+<article class="lab"><div class="number">LAB 03 / AMM SIMULATOR</div><h3>استخر نقدینگی را شبیه‌سازی کن.</h3><p>مدل ساده <span class="ltr">x × y = k</span>: فرض کن استخر یک میلیون USDC و ۵۰۰ ETH دارد. کارمزد و سایر جزئیات واقعی حذف شده‌اند.</p>
+<div class="field"><input type="number" id="amm-input" min="1" max="200000" step="100" value="10000" aria-label="USDC input"><button id="amm-run" type="button">محاسبه</button></div>
+<div class="output" id="amm-result" aria-live="polite">خروجی شبیه‌سازی اینجا نمایش داده می‌شود.</div></article>
+<article class="lab"><div class="number">LAB 04 / IMPERMANENT LOSS</div><h3>تغییر قیمت چه اثری روی LP دارد؟</h3><p>مدل ساده استخر ۵۰/۵۰، بدون کارمزد و بدون تغییر ترکیب نقدینگی. نسبت قیمت را تغییر بده.</p>
+<div class="range-row"><label for="price-ratio">نسبت قیمت دارایی نسبت به شروع</label><strong id="ratio-label" class="ltr">1.00×</strong><input type="range" id="price-ratio" min="25" max="400" value="100" step="5"></div>
+<div class="output" id="il-result" aria-live="polite">زیان ناپایدار نسبت به نگهداری ساده: ۰٪</div></article>
+</div></div></section>
+<section class="section" id="metrics"><div class="wrap">
+<div class="section-head"><div><div class="section-kicker">03 / MARKET INTELLIGENCE</div><h2>شاخص را بخوان؛<br>نه اینکه پرستشش کنی.</h2></div><p>هیچ معیار واحدی سیگنال قطعی خرید یا فروش نیست. تعریف، پوشش داده، بازه زمانی و محدودیت هر شاخص را باید بررسی کرد.</p></div>
+<div class="metric-tabs" role="group" aria-label="انتخاب شاخص"><button type="button" data-metric="tvl" aria-pressed="true">TVL</button><button type="button" data-metric="fees" aria-pressed="false">Fees</button><button type="button" data-metric="revenue" aria-pressed="false">Revenue</button><button type="button" data-metric="flows" aria-pressed="false">Exchange Flows</button><button type="button" data-metric="oi" aria-pressed="false">Open Interest</button><button type="button" data-metric="mvrv" aria-pressed="false">MVRV</button><button type="button" data-metric="sopr" aria-pressed="false">SOPR</button></div>
+<div class="metric-detail" aria-live="polite"><div class="number">METRIC FIELD GUIDE</div><h3 id="metric-title">Total Value Locked · TVL</h3><p id="metric-copy">ارزش دارایی‌های قفل‌شده یا سپرده‌شده در پروتکل، با قیمت‌گذاری و روش محاسبه ارائه‌دهنده داده. افزایش TVL لزوماً به معنی افزایش درآمد، کاربران فعال یا امنیت پروتکل نیست.</p></div>
+<div class="warn">احتیاط تحلیلی: قیمت دارایی‌ها، دوباره‌شماری وثیقه، تفاوت روش ارائه‌دهندگان و داده ناقص می‌توانند تفسیر TVL یا جریان صرافی را تغییر دهند. همیشه بیش از یک منبع را مقایسه کن.</div>
+</div></section>
+<section class="section alt" id="program"><div class="wrap">
+<div class="section-head"><div><div class="section-kicker">04 / WEB3 ROADMAP</div><h2>از شناخت شبکه<br>تا ارزیابی پروتکل.</h2></div><p>این مسیر بلندمدت‌تر از یک کارگاه است. پایلوت ترمی فقط مبانی و یک پروژه کوچک را پوشش می‌دهد؛ امنیت پیشرفته و معماری پروتکل مسیر تخصصی بعدی‌اند.</p></div>
+<div class="program">
+<article class="card"><span class="duration">STEP 00 · PROBLEM FIT</span><h3>آیا بلاکچین لازم است؟</h3><p>اعتماد، هماهنگی چندطرفه، هزینه، حریم خصوصی و مقایسه با معماری متمرکز.</p><p><strong>خروجی:</strong> یادداشت تصمیم معماری.</p></article>
+<article class="card"><span class="duration">STEP 01 · FUNDAMENTALS</span><h3>شبکه و EVM</h3><p>گره، اجماع، حساب، تراکنش، گس، بلوک، کلید، اکسپلورر و ماشین مجازی اتریوم.</p><p><strong>خروجی:</strong> خواندن یک تراکنش عمومی.</p></article>
+<article class="card"><span class="duration">STEP 02 · BUILD</span><h3>قرارداد هوشمند</h3><p>Solidity، ABI، رویدادها، تست، محیط محلی، دسترسی‌ها و مستندسازی.</p><p><strong>خروجی:</strong> قرارداد ساده با تست.</p></article>
+<article class="card"><span class="duration">STEP 03 · DEFI</span><h3>سازوکارهای مالی</h3><p>DEX، AMM، نقدینگی، لغزش قیمت، زیان ناپایدار، وام، وثیقه و لیکوییدیشن.</p><p><strong>خروجی:</strong> شبیه‌ساز AMM یا وثیقه.</p></article>
+<article class="card"><span class="duration">STEP 04 · DATA</span><h3>داده آن‌چین</h3><p>رویدادها، تراکنش‌ها، TVL، Fees، Revenue، داده ناقص و محدودیت برچسب آدرس‌ها.</p><p><strong>خروجی:</strong> گزارش یا داشبورد مستند.</p></article>
+<article class="card"><span class="duration">STEP 05 · RISK</span><h3>وابستگی و امنیت</h3><p>اوراکل، TWAP، پل، لایه ۲، MEV، کنترل دسترسی، مدل تهدید و تست.</p><p><strong>خروجی:</strong> بازبینی اولیه یک پروتکل آموزشی.</p></article>
+</div></div></section><section class="section alt" id="adaptive-plan"><div class="wrap">
+  <div class="section-head"><div><div class="section-kicker">05 / ADAPTIVE PLAN</div><h2>برنامه شروع را متناسب با زمانت بچین</h2></div><p>این انتخاب‌گر فقط بسته مقدماتی را زمان‌بندی می‌کند؛ برای مسیر کامل، مراحل بالا و نقشه‌راه README را ببین. اطلاعاتی ذخیره یا ارسال نمی‌شود.</p></div>
+  <div class="lab-grid">
+    <div class="lab">
+      <h3>انتخاب محتوای دوره</h3>
+      <div class="fit-list">
+        <label><input class="crypto-module" type="checkbox" value="2.5" data-title="مبانی بلاکچین" checked>مبانی بلاکچین و خواندن تراکنش <b>۲٫۵ ساعت</b></label>
+        <label><input class="crypto-module" type="checkbox" value="3" data-title="DeFi و اقتصاد پروتکل" checked>DeFi و اقتصاد پروتکل <b>۳ ساعت</b></label>
+        <label><input class="crypto-module" type="checkbox" value="2" data-title="داده آن‌چین">داده و هوشمندی آن‌چین <b>۲ ساعت</b></label>
+      </div>
+      <p class="muted">برای این مسیر هیچ تعداد ساعت، هفته یا نشست اجباری نیست. ماژول‌ها را بر اساس پیش‌نیاز و هدف انتخاب کن؛ پس از تحویل خروجی قابل بازبینی به ماژول بعدی برو.</p>
+      <div class="range-row"><label for="crypto-practice">سهم تمرین عملی</label><strong id="crypto-practice-label">۶۰٪</strong><input id="crypto-practice" type="range" min="40" max="80" step="5" value="60"></div>
+    </div>
+    <div class="lab">
+      <h3>خروجی برنامه شخصی</h3>
+      <div class="output" id="crypto-plan-result" aria-live="polite"></div>
+      <p class="warn">این دوره آموزشی است، نه توصیه سرمایه‌گذاری. تمرین‌ها با داده عمومی و کیف پول آزمایشی/بدون اتصال کیف پول انجام می‌شوند. هیچ خریدوفروشی بخشی از برنامه نیست.</p>
+    </div>
+  </div>
+</div></section><p class="muted" style="margin:2rem 0"><a href="index.html">← برگشت به صفحهٔ اصلی مسیر</a> · <a href="index.html#sace-diag">آزمون تشخیصی</a> · <a href="index.html#next-steps">ادامهٔ مسیر</a></p></main>
+<footer class="footer"><div class="wrap"><span>© 2026 · AFTER THE HYPE · پروژه آموزشی</span><a href="#top">بازگشت به بالا ↑</a><span class="ltr">BUILT TO QUESTION THE HYPE.</span><nav class="ecosystem-links" aria-label="سه مسیر اکوسیستم مالی SACE"><a href="https://shaiinarab.github.io/sace-roadmap-fintech/">مسیر فین‌تک و استارتاپ</a><a href="https://shaiinarab.github.io/sace-roadmap-quant/">مسیر مالی کمی</a><a href="https://shaiinarab.github.io/sace-roadmap-web3/">مسیر وب۳ و دیفای</a><a href="https://shaiinarab.github.io/sace-hub/">پورتال مستقل SACE</a><a href="https://shaiinarab.github.io/sace-roadmap-everyday-ai/">کارگاه صفر</a><a href="https://shaiinarab.github.io/sace-roadmap-linux/">Linux</a><a href="https://shaiinarab.github.io/sace-roadmap-research/">Researcher</a><a href="https://shaiinarab.github.io/sace-course-technical-english/">CE English</a></nav></div></footer>
+<script>
+(function(){
+  const fmt = new Intl.NumberFormat('fa-IR',{maximumFractionDigits:4});
+  const fit = Array.from(document.querySelectorAll('.fit-q'));
+  const fitResult = document.getElementById('fit-result');
+  function updateFit(){
+    const n = fit.filter(x=>x.checked).length;
+    const labels = ['۰ از ۴ پاسخ انتخاب شده؛ اول مسئله را دقیق تعریف کن.','یک نشانه دیده شد؛ شاید یک دیتابیس ساده کافی باشد.','دو نشانه؛ معماری توزیع‌شده را با گزینه‌های متمرکز مقایسه کن.','سه نشانه؛ بررسی بلاکچین می‌تواند منطقی باشد، نه قطعی.','چهار نشانه؛ حالا هزینه، حریم خصوصی، امنیت و پیچیدگی را بسنج.'];
+    fitResult.textContent = labels[n];
+  }
+  fit.forEach(x=>x.addEventListener('change',updateFit));
+  const txInput=document.getElementById('tx-hash'), txResult=document.getElementById('tx-result');
+  document.getElementById('open-tx').addEventListener('click',function(){
+    const hash=txInput.value.trim();
+    if(!/^0x[a-fA-F0-9]{64}$/.test(hash)){txResult.textContent='قالب هش معتبر نیست. هش اتریوم باید با 0x شروع شود و پس از آن ۶۴ رقم هگزادسیمال داشته باشد.';return;}
+    txResult.textContent='قالب هش درست است؛ وضعیت واقعی تراکنش را در اکسپلورر بررسی کن.';
+    window.open('https://etherscan.io/tx/'+hash,'_blank','noopener,noreferrer');
+  });
+  function runAmm(){
+    const input=Math.max(0,Number(document.getElementById('amm-input').value)||0);
+    const x=1000000,y=500;
+    if(input<=0){document.getElementById('amm-result').textContent='مقدار باید بزرگ‌تر از صفر باشد.';return;}
+    if(input>200000){document.getElementById('amm-result').textContent='برای این تمرین مقدار را تا ۲۰۰٬۰۰۰ USDC نگه دار.';return;}
+    const out=(x*y)/(x+input);
+    const ethOut=y-out;
+    const impact=(input/(x+input))*100;
+    document.getElementById('amm-result').innerHTML='خروجی تقریبی: <strong>'+fmt.format(ethOut)+' ETH</strong><br>اثر قیمتی مدل: <strong>'+fmt.format(impact)+'٪</strong><br><span class="muted">محاسبه بدون کارمزد و بر اساس ذخایر فرضی ۱٬۰۰۰٬۰۰۰ USDC و ۵۰۰ ETH است.</span>';
+  }
+  document.getElementById('amm-run').addEventListener('click',runAmm);runAmm();
+  const ratio=document.getElementById('price-ratio');
+  function runIL(){
+    const r=Number(ratio.value)/100;
+    const il=(2*Math.sqrt(r)/(1+r)-1)*100;
+    document.getElementById('ratio-label').textContent=r.toFixed(2)+'×';
+    document.getElementById('il-result').innerHTML='زیان ناپایدار نسبت به نگهداری ساده: <strong>'+fmt.format(Math.abs(il))+'٪</strong><br><span class="muted">در این مدل ساده، LP نسبت به HODL به همین میزان عقب می‌ماند؛ کارمزد و تغییرات واقعی استخر لحاظ نشده‌اند.</span>';
+  }
+  ratio.addEventListener('input',runIL);runIL();
+  const metrics={
+    tvl:['Total Value Locked · TVL','ارزش دارایی‌های قفل‌شده یا سپرده‌شده در پروتکل، با قیمت‌گذاری و روش محاسبه ارائه‌دهنده داده. افزایش TVL لزوماً به معنی افزایش درآمد، کاربران فعال یا امنیت پروتکل نیست.'],
+    fees:['Fees · کارمزد','مبالغی که کاربران برای استفاده از پروتکل پرداخت می‌کنند. باید روشن باشد چه کسی کارمزد را می‌گیرد و داده مربوط به کدام شبکه، محصول و بازه زمانی است.'],
+    revenue:['Revenue · درآمد','بخشی از کارمزد یا جریان اقتصادی که طبق تعریف ارائه‌دهنده به پروتکل یا ذی‌نفعان آن می‌رسد. Fees و Revenue را نباید خودکار یکی گرفت.'],
+    flows:['Exchange Flows · جریان صرافی','ورودی و خروجی دارایی به آدرس‌های منتسب به صرافی‌ها. برچسب آدرس‌ها ناقص است و انتقال به صرافی الزاماً به معنی قصد فروش نیست.'],
+    oi:['Open Interest · موقعیت باز','ارزش یا تعداد قراردادهای مشتقه باز. OI بالا به‌تنهایی جهت بازار را نشان نمی‌دهد؛ Funding، حجم و ساختار موقعیت‌ها هم مهم‌اند.'],
+    mvrv:['Market Value to Realized Value · MVRV','مقایسه ارزش بازار با ارزش تحقق‌یافته در یک روش مشخص. تعریف و نسخه شاخص، گروه دارایی و چرخه بازار بر تفسیر آن اثر می‌گذارند.'],
+    sopr:['Spent Output Profit Ratio · SOPR','نسبت ارزش خروجی‌های خرج‌شده به ارزش آن‌ها هنگام ایجاد. این معیار به روش فیلتر کردن تراکنش‌ها و بازه زمانی حساس است و به‌تنهایی پیش‌بینی قیمت نیست.']
+  };
+  document.querySelectorAll('[data-metric]').forEach(btn=>btn.addEventListener('click',function(){
+    document.querySelectorAll('[data-metric]').forEach(b=>b.setAttribute('aria-pressed','false'));
+    btn.setAttribute('aria-pressed','true');
+    const m=metrics[btn.dataset.metric];
+    document.getElementById('metric-title').textContent=m[0];
+    document.getElementById('metric-copy').textContent=m[1];
+  }));
+
+  const cryptoModules=Array.from(document.querySelectorAll('.crypto-module'));
+  const cryptoPractice=document.getElementById('crypto-practice');
+  const cryptoPlan=document.getElementById('crypto-plan-result');
+  function updateCryptoPlan(){
+    const selected=cryptoModules.filter(x=>x.checked);
+    const practice=Number(cryptoPractice.value);
+    document.getElementById('crypto-practice-label').textContent=practice.toLocaleString('fa-IR')+'٪';
+    if(!selected.length){
+      cryptoPlan.textContent='یک یا چند ماژول را انتخاب کن تا مسیر پیشنهادی ساخته شود.';
+      return;
+    }
+    const names=selected.map(x=>x.dataset.title).join('، ');
+    cryptoPlan.innerHTML='<strong>ماژول‌های انتخابی:</strong> '+names+
+      '<br><strong>روش اجرا:</strong> از پیش‌نیاز شروع کن و فقط مفهوم لازم برای خروجی را یاد بگیر.'+
+      '<br><strong>تمرین عملی:</strong> '+practice.toLocaleString('fa-IR')+'٪ از فعالیت یادگیری.'+
+      '<br><strong>معیار پیشرفت:</strong> تحویل و بازبینی خروجی؛ نه گذشت زمان.'+
+      '<br><span class="muted">این برنامه یک نقشه انتخاب ماژول است، نه تقویم یا تعهد زمانی.</span>';
+  }
+  [...cryptoModules,cryptoPractice].forEach(x=>x.addEventListener('change',updateCryptoPlan));
+  cryptoPractice.addEventListener('input',updateCryptoPlan);
+  updateCryptoPlan();
+
+})();
+</script>
+<section class="section alt" id="interdisciplinary"><div class="wrap"><div class="section-head"><div><div class="section-kicker">CROSS-ASSOCIATION PRACTICE / 06</div><h2>پروتکل را فقط از روی کد ارزیابی نکن.</h2></div><p>همکاری پیشنهادی با انجمن‌های علمی مدیریت، حقوق و حسابداری؛ مشارکت هر انجمن اختیاری است و فقط پس از اعلام تمایل و توافق روی همین پروژه تعریف می‌شود.</p></div><div class="delivery-grid"><article class="delivery-panel"><h3>مدیریت / Product &amp; Governance</h3><p>مدیریت محصول، عملیات، تصمیم‌گیری پروتکل، انگیزه‌ها و ریسک خزانه.</p></article><article class="delivery-panel"><h3>حقوق / Digital Assets &amp; Contracts</h3><p>قرارداد، مالکیت فکری، حریم خصوصی، حمایت مصرف‌کننده و ریسک مقرراتی.</p></article><article class="delivery-panel"><h3>حسابداری / On-chain Accounting</h3><p>دفترکل، تطبیق رویدادها، طبقه‌بندی دارایی، کارمزد، گزارش‌گری و کنترل.</p></article></div><div class="note">پروژه مشترک پیشنهادی: ارزیابی آموزشی پروتکل آزمایشی با داده عمومی و دارایی ساختگی؛ بدون پول واقعی، کلید خصوصی یا توصیه سرمایه‌گذاری. همکاری رسمی فقط پس از توافق نمایندگان اعلام می‌شود.</div><a class="doclink" href="https://github.com/Shaiinarab/sace-roadmap-web3/blob/main/docs/interdisciplinary-tracks.md">جزئیات نقش‌ها و ماژول‌ها ↗</a><div class="doclink">یادداشت داخلی قابلیت‌های احتمالی همکاران: <a href="https://github.com/Shaiinarab/sace-hub/blob/main/06-research/archive/partner-capability-notes.md">مدیریت، حقوق و حسابداری</a></div></div></section>
+<script>window.SACE_DIAG={"title": "آزمون تشخیصی مسیر — اول جایت را پیدا کن، بعد شروع کن", "intro": "به هر مرحله‌ای که بلد نیستی صادقانه «نمی‌دانم» بزن. نتیجه می‌گوید: تازه شروع می‌کنی، وسط مسیری، در آخرین ایستگاهی، یا روی یک مفهوم مشخص گیر کرده‌ای — و دقیقاً همان مفهوم کجاست.", "stages": [{"num": "01", "title": "مسئله و شبکه", "qs": [{"q": "«آیا بلاکچین لازم است؟» چه سؤالی است؟", "opts": ["سؤال تبلیغاتی فصل اول", "آزمون تناسب: آیا مسئله اعتماد/هماهنگی چندطرفه دارد که متمرکز حلش نکند؟", "سؤال دربارهٔ استخراج", "نام یک ارز"], "a": 1, "concept": "آزمون تناسب بلاکچین"}, {"q": "هش (hash) چه خاصیتی دارد؟", "opts": ["قابل برگشت است", "ورودی → خروجی ثابت‌طول؛ تغییر کوچک، خروجی کاملاً متفاوت؛ برگشت‌ناپذیر", "فقط برای رمزگذاری فایل است", "برای سرعت اینترنت است"], "a": 1, "concept": "خاصیت هش"}]}, {"num": "02", "title": "قرارداد هوشمند و EVM", "qs": [{"q": "قرارداد هوشمند (smart contract) چیست؟", "opts": ["قرارداد کاغذی اسکن‌شده", "کدی روی بلاکچین که بدون واسطه و طبق قواعدش اجرا می‌شود", "اپ موبایل", "امضای دیجیتال روی PDF"], "a": 1, "concept": "تعریف قرارداد هوشمند"}, {"q": "گس (gas) برای چیست؟", "opts": ["سوخت ماشین", "هزینهٔ محاسبه و ذخیره‌سازی روی شبکه؛ از اجرای بی‌نهایت جلوگیری می‌کند", "سرعت اینترنت", "کارمزد صرافی ایرانی"], "a": 1, "concept": "نقش gas"}]}, {"num": "03", "title": "استانداردها و تعامل", "qs": [{"q": "ERC-20 چیست؟", "opts": ["یک بلاکچین", "استاندارد توکن مثلی (fungible) روی اتریوم", "کیف پول", "صرافی"], "a": 1, "concept": "استاندارد ERC-20"}, {"q": "کلید خصوصی چه چیزی را ثابت می‌کند؟", "opts": ["آدرس خانه‌ات را", "مالکیت و اختیار امضای تراکنش برای یک آدرس عمومی", "رمز وای‌فای", "هویت ملی"], "a": 1, "concept": "کلید خصوصی و امضا"}]}, {"num": "04", "title": "امور مالی و DeFi", "qs": [{"q": "TVL در DeFi یعنی چه؟", "opts": ["مجموع تراکنش‌های روزانه", "ارزش کل سرمایهٔ قفل‌شده در پروتکل؛ شاخص اندازه، نه لزوماً سلامت", "تعداد کاربران فعال", "سرعت بلاکچین"], "a": 1, "concept": "معنای TVL"}, {"q": "استخر نقدینگی (liquidity pool) چه می‌کند؟", "opts": ["بازی شانس", "دو دارایی قفل می‌شوند و معامله‌گر با کارمزد از آن‌ها مبادله می‌کند (مدل AMM)", "وام بانکی", "استخراج بیت‌کوین"], "a": 2, "concept": "سازوکار AMM"}]}, {"num": "05", "title": "وابستگی‌ها و ریسک پروتكل", "qs": [{"q": "اوراکل (oracle) چرا نقطهٔ ریسک است؟", "opts": ["چون کند است", "دادهٔ بیرون از زنجیره را وارد قرارداد می‌کند؛ دستکاریش کل پروتکل را می‌خواباند", "چون رایگان است", "اوراکل همان RPC است"], "a": 1, "concept": "ریسک اوراکل"}, {"q": "MEV یعنی چه؟", "opts": ["نام یک توکن", "Maximal Extractable Value: استخراج ارزش از ترتیب تراکنش‌ها توسط اعتبارسنج/جستجوگرها", "هزینهٔ گاز", "نوع کیف پول"], "a": 1, "concept": "مفهوم MEV"}]}, {"num": "06", "title": "داده آن‌چین", "qs": [{"q": "مهم‌ترین منبع دادهٔ آن‌چین چیست؟", "opts": ["توییت‌ها", "رویدادها و تراکنش‌های روی زنجیره؛ قابل مشاهده و ممیزی برای همه", "گروه‌های تلگرامی", "قیمت در صرافی محلی"], "a": 1, "concept": "منبع اولیهٔ دادهٔ آن‌چین"}, {"q": "برای پرس‌وجوی دادهٔ آن‌چین معمولاً از چه ترکیبی استفاده می‌شود؟", "opts": ["فقط اکسل", "SQL روی دادهٔ تراکنش/رویداد (مثل Dune) + خواندن قرارداد", "حدس از روی نمودار", "فقط API یک صرافی"], "a": 1, "concept": "تحلیل آن‌چین با SQL"}]}, {"num": "07", "title": "امنیت و پروژه", "qs": [{"q": "اولین قدم ارزیابی یک پروتکل چیست؟", "opts": ["خرید توکنش", "خواندن کد و مستندات و فهم مدل تهدید؛ بعد سناریوهای حمله", "دنبال‌کردن اینفلوئنسرها", "بررسی رنگ سایت"], "a": 1, "concept": "روش ارزیابی پروتکل"}]}], "nextLinks": [{"t": "پروژهٔ تحلیل آن‌چین خودت", "href": "https://shaiinarab.github.io/sace-roadmap-web3/#labs", "d": "یک پروتکل انتخاب کن، رویدادهایش را با SQL بکش و گزارش ریسک بنویس."}, {"t": "از هایپ تا محصول مالی", "href": "https://shaiinarab.github.io/sace-roadmap-fintech/", "d": "اگر مسئله واقعاً مالی است، مسیر FinTech چارچوب محصول و اعتماد را می‌دهد."}, {"t": "پژوهش کمی روی دادهٔ بازار", "href": "https://shaiinarab.github.io/sace-roadmap-quant/", "d": "دادهٔ آن‌چین + روش Quant یعنی تحلیل قابل آزمون."}, {"t": "کارگاه: سواد داده و رسانه", "href": "https://shaiinarab.github.io/sace-hub/programs/", "d": "تشخیص هایپ از داده؛ در کارگاه‌های دادهٔ هاب."}]};</script><script src="./assets/sace-diag.js"></script></body>
+</html>
