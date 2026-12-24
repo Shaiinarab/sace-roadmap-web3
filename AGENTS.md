@@ -10,7 +10,7 @@ verified: 2026-12-11
 
 # Web3 & DeFi Roadmap | AFTER THE HYPE — agent instructions
 
-Repo `sace-roadmap-web3` (folder `roadmaps/web3-roadmap/`, independent git clone — the Uni
+Repo `sace-roadmap-web3` (folder `association/roadmaps/web3-roadmap/`, independent git clone — the Uni
 workspace is not one repo, so there is no workspace-level undo here).
 
 ## Read first (pointers, do not rediscover)
